@@ -1,8 +1,8 @@
-/* eGuard · service worker (Rev 0.5)
+/* eGuard · service worker (Rev 0.6)
    - index.html: red primero, copia local si no hay señal (la consola sigue cifrada en la copia).
    - librerías, estilos, íconos y modelo 3D versionado: copia local primero, se actualiza en segundo plano.
    - todo lo que no sea GET (correo, futuras APIs) pasa directo a la red. */
-const VERSION = "a58c4f23a561";
+const VERSION = "098fdb5796c4";
 const CACHE = "eguard-" + VERSION;
 const CORE = ["./", "./index.html", "./mobile.css", "./manifest.webmanifest", "./favicon.ico", "./apple-touch-icon.png",
   "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png",

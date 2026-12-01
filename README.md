@@ -2,14 +2,14 @@
 
 Plataforma de supervisión industrial · Americorp
 
-Sitio estático. La consola y el modelo 3D se publican cifrados (AES-GCM 256, clave derivada con PBKDF2-SHA256 de 250 000 iteraciones a partir del usuario y la contraseña); solo se descifran en el navegador tras iniciar sesión.
+Sitio estático. La consola y el gemelo digital se publican cifrados (AES-GCM 256, clave derivada con PBKDF2-SHA256 de 250 000 iteraciones a partir del usuario y la contraseña); solo se descifran en el navegador tras iniciar sesión.
 
 ## Contenido
 
 | Archivo | Función |
 |---|---|
 | `index.html` | Pantalla de acceso + consola eGuard cifrada |
-| `p3d.enc.txt` | Modelo 3D del chancado primario, cifrado |
+| `gemelo.enc.txt` | Gemelo digital del colector de polvo (desde las tolvas hasta la chimenea), cifrado |
 | `mobile.css` | Capa móvil: barra en dos filas, tablas en tarjetas, diagrama desplazable (≤ 760 px y teléfono en horizontal) |
 | `manifest.webmanifest` | Datos de la app instalable (nombre, íconos, colores) |
 | `sw.js` | Service worker: abre sin señal con la última copia y acelera la carga |

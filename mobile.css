@@ -1,4 +1,4 @@
-/* eGuard Rev 0.5 · capa móvil
+/* eGuard Rev 0.6 · capa móvil
    Se inyecta después del estilo de la consola. Solo actúa en pantallas angostas (≤ 760 px)
    y en modo app instalada; el escritorio queda igual. */
 
@@ -214,7 +214,7 @@
   .mact{justify-content:stretch}
   .mact .btn{flex:1;padding:9px 10px}
 
-  /* ---------- vista 3D ---------- */
+  /* ---------- gemelo digital ---------- */
   .frame3d{height:calc(100dvh - 250px);min-height:300px}
 
   /* ---------- Auki y avisos ---------- */
