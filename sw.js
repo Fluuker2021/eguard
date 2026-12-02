@@ -2,7 +2,7 @@
    - index.html: red primero, copia local si no hay señal (la consola sigue cifrada en la copia).
    - librerías, estilos, íconos y modelo 3D versionado: copia local primero, se actualiza en segundo plano.
    - todo lo que no sea GET (correo, futuras APIs) pasa directo a la red. */
-const VERSION = "2a1632d30605";
+const VERSION = "3b0e54fd2a6f";
 const CACHE = "eguard-" + VERSION;
 const CORE = ["./", "./index.html", "./mobile.css", "./manifest.webmanifest", "./favicon.ico", "./apple-touch-icon.png",
   "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png",
